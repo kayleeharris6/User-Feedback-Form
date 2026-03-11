@@ -17,7 +17,7 @@ form.addEventListener('input', function(event) {
     }
 
     if (event.target.id === 'email') {
-    emailCounter.textContent = email.value.length100 + '/100';
+    emailCounter.textContent = email.value.length + '/80';
     }
 
     if (event.target.id === 'comments') {
@@ -33,7 +33,7 @@ form.addEventListener('mouseover', function(event) {
     }
 
     if (event.target.id === 'email') {
-    email.title = 'Please enter your email (max 100 characters)';
+    email.title = 'Please enter your email (max 80 characters)';
     }
 
     if (event.target.id === 'comments') {
@@ -70,7 +70,7 @@ form.addEventListener('submit', function(event) {
     form.reset();
 
     nameCounter.textContent = '0/50';
-    emailCounter.textContent = '0/100';
+    emailCounter.textContent = '0/80';
     feedbackCounter.textContent = '0/500';
 });
 
